@@ -1,24 +1,24 @@
 const experiences = [
   {
-    title: "Software Engineer Intern",
+    title: "Software Engineer Co-op",
     org: "Klaviyo",
     date: "January 2026 — Present",
     description:
-      "Full-stack software engineer intern on the core reporting team at Klaviyo.",
+      "Full-stack software engineer co-op on the core reporting team at Klaviyo.",
   },
   {
     title: "Sandbox Technical Lead",
     org: "Sandbox",
     date: "August 2025 — Present",
     description:
-      "I am the current tech lead for Cooper, where I help my team manage our tickets, and we are planning on completing this project this summe.!",
+      "I am the current tech lead for Cooper, where I help my team manage our tickets, and we are planning on completing this project this summer!",
   },
   {
-    title: "Senior Software Engineer",
+    title: "Lead Software Engineer",
     org: "NExT Consulting",
     date: "August 2025 — December 2025",
     description:
-      "In this role, I oversaw the development of Odyssey, a learning platform for Northeastern students. In this role, I organized tickets in a Linear project board and held daily standups with the team to ensure that we were on track for our weekly sprints.",
+      "In this role, I oversaw the development of Odyssey, a learning platform for Northeastern students. I organized tickets in a Linear project board and held daily standups with the team to ensure that we were on track for our weekly sprints.",
   },
   {
     title: "Software Engineering Internship",

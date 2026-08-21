@@ -1,17 +1,24 @@
 const experiences = [
   {
+    title: "Software Developer",
+    org: "Sandbox",
+    date: "September 2024 — Present",
+    description:
+      "I worked as a developer on Cooper for four semesters, and am switching to a new project this semester",
+  },
+  {
     title: "Software Engineer Co-op",
     org: "Klaviyo",
-    date: "January 2026 — Present",
+    date: "January 2026 — August 2026",
     description:
       "Full-stack software engineer co-op on the core reporting team at Klaviyo.",
   },
   {
     title: "Sandbox Technical Lead",
     org: "Sandbox",
-    date: "August 2025 — Present",
+    date: "August 2025 — April 2026",
     description:
-      "I am the current tech lead for Cooper, where I help my team manage our tickets, and we are planning on completing this project this summer!",
+      "I was the tech lead for Cooper, where I helped my team manage our tickets and prepare to ship the project",
   },
   {
     title: "Lead Software Engineer",

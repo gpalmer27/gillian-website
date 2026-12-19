@@ -104,7 +104,6 @@ export default function About() {
               { src: "/third.jpg", alt: "Gillian Palmer" },
               { src: "/image6.jpeg", alt: "Gillian Palmer" },
               { src: "/fourth.jpeg", alt: "Gillian Palmer" },
-              
             ]}
           />
         </div>

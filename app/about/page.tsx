@@ -23,6 +23,8 @@ import {
   SiTerraform,
   SiTrpc,
   SiTypescript,
+  SiFirebase,
+  SiSupabase,
 } from "react-icons/si";
 
 const skillGroups: {
@@ -44,6 +46,7 @@ const skillGroups: {
     category: "Libraries & Frameworks",
     items: [
       { name: "React", Icon: SiReact },
+      { name: "React Native", Icon: SiReact },
       { name: "Next.js", Icon: SiNextdotjs },
       { name: "Tailwind CSS", Icon: SiTailwindcss },
       { name: "Node.js", Icon: SiNodedotjs },
@@ -62,6 +65,8 @@ const skillGroups: {
       { name: "Jest", Icon: SiJest },
       { name: "PostgreSQL", Icon: SiPostgresql },
       { name: "MySQL", Icon: SiMysql },
+      { name: "Supabase", Icon: SiSupabase },
+      { name: "Firebase", Icon: SiFirebase },
       { name: "PostHog", Icon: SiPosthog },
       { name: "Strapi", Icon: SiStrapi },
       { name: "Linear", Icon: SiLinear },
@@ -92,10 +97,14 @@ export default function About() {
         <div className="shrink-0 order-1 md:order-2">
           <ImageCarousel
             images={[
+              { src: "/image7.jpeg", alt: "Gillian Palmer" },
               { src: "/first.jpeg", alt: "Gillian Palmer" },
               { src: "/second.jpeg", alt: "Gillian Palmer" },
+              { src: "/image5.jpeg", alt: "Gillian Palmer" },
               { src: "/third.jpg", alt: "Gillian Palmer" },
+              { src: "/image6.jpeg", alt: "Gillian Palmer" },
               { src: "/fourth.jpeg", alt: "Gillian Palmer" },
+              
             ]}
           />
         </div>

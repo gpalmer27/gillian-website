@@ -4,7 +4,7 @@ const experiences = [
     org: "Sandbox",
     date: "September 2024 — Present",
     description:
-      "I worked as a developer on Cooper for four semesters, and am switching to a new project this semester",
+      "I worked as a developer on Cooper for four semesters, and am now working on the Sightline app for a professor at Northeastern.",
   },
   {
     title: "Software Engineer Co-op",

@@ -2,11 +2,22 @@ import Image from "next/image";
 
 const projects = [
   {
+    title: "Sightline",
+    image: "/sightline.png",
+    date: "September 2026 — Present",
+    description:
+      "I am currently working on a citizen science mobile app within Sandbox that will eventually be shared with NASA researchers.",
+    tech: ["React Native", "Supabase", "Expo"],
+    links: [
+      { label: "GitHub", href: "https://github.com/sandboxnu/citizen-science" },
+    ],
+  },
+  {
     title: "Cooper",
     image: "/cooper.png",
-    date: "September 2024 — Present",
+    date: "September 2024 — June 2026",
     description:
-      "I am currently working with a team of designers and developers in Sandbox, a CS club at Northeastern, to create a full-stack co-op evaluation resource. This project uses the T3 tech stack, and some features that I have added include API endpoints and frontend and backend filtering. We recently had an internal release of our website and plan on having a larger release soon!",
+      "I worked with a team of designers and developers in Sandbox, a CS club at Northeastern, to create a full-stack co-op evaluation resource. This project uses the T3 tech stack, and some features that I added include API endpoints and frontend and backend filtering.",
     tech: ["Next.js", "TypeScript", "tRPC", "Tailwind CSS", "Drizzle ORM"],
     links: [
       { label: "GitHub", href: "https://github.com/sandboxnu/cooper" },
